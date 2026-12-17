@@ -192,7 +192,6 @@ $categories = ['Fiksi', 'Teknologi', 'Sains', 'Sejarah', 'Referensi', 'Umum'];
     <?php endif; ?>
 
     <main class="layout">
-      <!-- PANEL KIRI: CREATE atau UPDATE -->
       <aside class="panel">
         <?php if ($editBook): ?>
           <div class="panel-head">
@@ -289,7 +288,6 @@ $categories = ['Fiksi', 'Teknologi', 'Sains', 'Sejarah', 'Referensi', 'Umum'];
         <?php endif; ?>
       </aside>
 
-      <!-- PANEL KANAN: READ, QUICK UPDATE STOK, DELETE -->
       <section class="panel">
         <div class="toolbar">
           <div>
